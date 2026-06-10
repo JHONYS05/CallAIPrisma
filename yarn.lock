@@ -186,47 +186,47 @@
     "@jridgewell/resolve-uri" "^3.0.3"
     "@jridgewell/sourcemap-codec" "^1.4.10"
 
-"@next/env@16.3.0-preview.0":
-  version "16.3.0-preview.0"
-  resolved "https://registry.yarnpkg.com/@next/env/-/env-16.3.0-preview.0.tgz#e20f1c2f73a27b383aa1d5aff8bac584ac1fe74b"
-  integrity sha512-+VInaDVwj4O/VhOpldUNlDxw5uvJk4jlDpGuE6qWGiPavXUmlrjf1YZYQWXY20qXX7T6K5Fi6N0s+ONrabIi/Q==
+"@next/env@16.3.0-preview.3":
+  version "16.3.0-preview.3"
+  resolved "https://registry.yarnpkg.com/@next/env/-/env-16.3.0-preview.3.tgz#c0f5cda489308b8de05d3dd870a99a1010d80e8a"
+  integrity sha512-7Cf2vVVLWMnmHvB6NFfYTTGzd9x7gnUs4VQGb9ImyVDvKOEI43mHTVWL+ixp29Vqyw+//DC1y+EhvI7xBSrVfQ==
 
-"@next/swc-darwin-arm64@16.3.0-preview.0":
+"@next/swc-darwin-arm64@16.3.0-preview.3":
   version "16.3.0-preview.3"
   resolved "https://registry.yarnpkg.com/@next/swc-darwin-arm64/-/swc-darwin-arm64-16.3.0-preview.3.tgz#6c132f0ca40e8e13fa293f67d75b12a53a794391"
   integrity sha512-V4q5UyOaCQues2ku472Nhx/KgbzJVu92OHhCAgUnrOXs+Yx2EmsycemoJvoWZOlqfknXxgWw829LMY6cEj7+wQ==
 
-"@next/swc-darwin-x64@16.3.0-preview.0":
+"@next/swc-darwin-x64@16.3.0-preview.3":
   version "16.3.0-preview.3"
   resolved "https://registry.yarnpkg.com/@next/swc-darwin-x64/-/swc-darwin-x64-16.3.0-preview.3.tgz#5bdfcbaac99f6ea53c9ab2d47f9368b384d2f171"
   integrity sha512-zj4rZaJgzfAjxyo3KyhEEKSJi/ljG/86w02oQZ/l0RbaGe0n0MFwN0AipfGJWpug8CFvFCdibiMrEp2IWJQzPA==
 
-"@next/swc-linux-arm64-gnu@16.3.0-preview.0":
+"@next/swc-linux-arm64-gnu@16.3.0-preview.3":
   version "16.3.0-preview.3"
   resolved "https://registry.yarnpkg.com/@next/swc-linux-arm64-gnu/-/swc-linux-arm64-gnu-16.3.0-preview.3.tgz#716c5839ea0726925ba4bb80b8334c4b75a6dd28"
   integrity sha512-pbOrG3Jzu24iIcr4INV/qsHkfSocWDBmxxNTOVqTDXCFEGSoqTqxI8gFFJDb/A+Lo230tLkO+B6tFdXM7RGI7w==
 
-"@next/swc-linux-arm64-musl@16.3.0-preview.0":
+"@next/swc-linux-arm64-musl@16.3.0-preview.3":
   version "16.3.0-preview.3"
   resolved "https://registry.yarnpkg.com/@next/swc-linux-arm64-musl/-/swc-linux-arm64-musl-16.3.0-preview.3.tgz#748cd9640c3fe7f4e40de0f743a551d1c575e829"
   integrity sha512-RtgLCtvoFufWQCx08t2v+5Hqdc/nifKqYPliudAO7OeZhtpHrtfjeBLkvkpQ9gQ2eVI96D9DS6asqFp5lksVng==
 
-"@next/swc-linux-x64-gnu@16.3.0-preview.0":
+"@next/swc-linux-x64-gnu@16.3.0-preview.3":
   version "16.3.0-preview.3"
   resolved "https://registry.yarnpkg.com/@next/swc-linux-x64-gnu/-/swc-linux-x64-gnu-16.3.0-preview.3.tgz#a86e9ed65ffd14144823408bc3cb1d834d0dc90c"
   integrity sha512-eAGbuYZgFgs4AceKjCtMx7D/gn0CI7Eyv3KiJiEpDOov/ZdBxBdvrJ4HSpclUtB4wfwE+Hb7ni8ClgR77e9xaA==
 
-"@next/swc-linux-x64-musl@16.3.0-preview.0":
+"@next/swc-linux-x64-musl@16.3.0-preview.3":
   version "16.3.0-preview.3"
   resolved "https://registry.yarnpkg.com/@next/swc-linux-x64-musl/-/swc-linux-x64-musl-16.3.0-preview.3.tgz#f9f3fb4d8d7a18bd20c6608c5b0360fe55ccf271"
   integrity sha512-qmcteaom9gUYOISdvOu6k/n4eH83nlshUCzA2WjFx1a02hE3R2Ey2QL731mEG44foYddqCBPJQo/NdTXodiZWA==
 
-"@next/swc-win32-arm64-msvc@16.3.0-preview.0":
+"@next/swc-win32-arm64-msvc@16.3.0-preview.3":
   version "16.3.0-preview.3"
   resolved "https://registry.yarnpkg.com/@next/swc-win32-arm64-msvc/-/swc-win32-arm64-msvc-16.3.0-preview.3.tgz#68c218498e8967b16c045100768f8636a883db5a"
   integrity sha512-2GsWvIwop25ke7ru8f8eenvNXxhDjnolmXsU5la/P8tLBfRNR3Aqos+1lS4UKZ6+0ZSEsUAY7cGadls9D+ddcA==
 
-"@next/swc-win32-x64-msvc@16.3.0-preview.0":
+"@next/swc-win32-x64-msvc@16.3.0-preview.3":
   version "16.3.0-preview.3"
   resolved "https://registry.yarnpkg.com/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-16.3.0-preview.3.tgz#ee00fc89bb940ec74977db18fedfabea61519308"
   integrity sha512-wAzJHg7wwL7E+0DHiAIDI1UIImj4TVZAdfQalsUXlPlCTNRcCtxre0gUDXH1s3KHs9A6j7jYIRO1+8NTKZse+g==
@@ -873,25 +873,25 @@ next-auth@4.24.14:
     uuid "^8.3.2"
 
 next@^16.3.0-preview.0:
-  version "16.3.0-preview.0"
-  resolved "https://registry.yarnpkg.com/next/-/next-16.3.0-preview.0.tgz#06e1ba2ec06504ae227cbeb565083678a4094bf0"
-  integrity sha512-RhziWcKWthAF6B2cAhlg6EIshYV3ABp5G3+UEe2OLeGcPeIwvgIVMKqgtIqSaHR+Dk10t5y/4gU7hQDYr/4Kpg==
+  version "16.3.0-preview.3"
+  resolved "https://registry.yarnpkg.com/next/-/next-16.3.0-preview.3.tgz#c4468f883b93c98eaadea98e19ca2fd46b1e63a1"
+  integrity sha512-t8yuPa2h4AtzTA2ZAS2vB1Srm8fA+8hKh0CHcwpvtEq6Cp+G/Bi68OPFuzgBq/qi+4wqHeXQTQhqqy3q2y/ZRw==
   dependencies:
-    "@next/env" "16.3.0-preview.0"
+    "@next/env" "16.3.0-preview.3"
     "@swc/helpers" "0.5.15"
     baseline-browser-mapping "^2.9.19"
     caniuse-lite "^1.0.30001579"
     postcss "8.5.10"
     styled-jsx "5.1.6"
   optionalDependencies:
-    "@next/swc-darwin-arm64" "16.3.0-preview.0"
-    "@next/swc-darwin-x64" "16.3.0-preview.0"
-    "@next/swc-linux-arm64-gnu" "16.3.0-preview.0"
-    "@next/swc-linux-arm64-musl" "16.3.0-preview.0"
-    "@next/swc-linux-x64-gnu" "16.3.0-preview.0"
-    "@next/swc-linux-x64-musl" "16.3.0-preview.0"
-    "@next/swc-win32-arm64-msvc" "16.3.0-preview.0"
-    "@next/swc-win32-x64-msvc" "16.3.0-preview.0"
+    "@next/swc-darwin-arm64" "16.3.0-preview.3"
+    "@next/swc-darwin-x64" "16.3.0-preview.3"
+    "@next/swc-linux-arm64-gnu" "16.3.0-preview.3"
+    "@next/swc-linux-arm64-musl" "16.3.0-preview.3"
+    "@next/swc-linux-x64-gnu" "16.3.0-preview.3"
+    "@next/swc-linux-x64-musl" "16.3.0-preview.3"
+    "@next/swc-win32-arm64-msvc" "16.3.0-preview.3"
+    "@next/swc-win32-x64-msvc" "16.3.0-preview.3"
     sharp "^0.34.5"
 
 node-domexception@1.0.0:
@@ -1040,9 +1040,9 @@ scmp@^2.1.0:
   integrity sha512-o/mRQGk9Rcer/jEEw/yw4mwo3EU/NvYvp577/Btqrym9Qy5/MdWGBqipbALgd2lrdWTJ5/gqDusxfnQBxOxT2Q==
 
 semver@^7.5.4, semver@^7.7.3:
-  version "7.8.3"
-  resolved "https://registry.yarnpkg.com/semver/-/semver-7.8.3.tgz#c350de61c2a1ddbc96d7fae3e5b6fcf92d477fbe"
-  integrity sha512-wnilbGyMxzbY7dNOl7jpKbLSjcfeweJWU5j4+u5qW+6/wuGD9KzIGOyZnQVSBM9E7DtWaaH3CyHkppYrKYoxwg==
+  version "7.8.4"
+  resolved "https://registry.yarnpkg.com/semver/-/semver-7.8.4.tgz#c73eceebae0616934be8dff28a7fd70757c8e696"
+  integrity sha512-rUCObTnP32Q08R2uuIrt7r9PlEonuTmtuXYcW6s5kjdlj3xbnwe+21yXptAUYcMAABLkYYTtnmzb3w3EDZfueA==
 
 sharp@^0.34.5:
   version "0.34.5"
