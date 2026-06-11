@@ -1,8 +1,8 @@
 "use client";
 import { useState, useEffect } from "react";
-import DashboardShell from "@/components/dashboard/DashboardShell";
-import { Badge, Card, CardHeader, StatCard, ActionButton } from "@/components/ui";
-import { useAuth, apiFetch } from "@/lib/useAuth";
+import DashboardShell from "../../../components/dashboard/DashboardShell";
+import { Badge, Card, CardHeader, StatCard, ActionButton } from "../../../components/ui";
+import { useAuth, apiFetch } from "../../../lib/useAuth";
 
 interface Appointment {
   id: number;
@@ -43,13 +43,11 @@ export default function AppointmentsPage() {
     apiFetch<{ results: Appointment[] }>("/api/appointments/?ordering=scheduled_at&limit=50")
       .then(d => setAppts(d.results))
       .catch(() => {});
-  }, [token]);
+  }, []);
 
   const changeStatus = async (id: number, action: "confirm" | "cancel") => {
     setAppts(prev => prev.map(a => a.id === id ? { ...a, status: action === "confirm" ? "confirmed" : "cancelled" } : a));
-    if (token) {
-      await apiFetch(`/api/appointments/${id}/${action}/`, token, { method: "POST" }).catch(() => {});
-    }
+    await apiFetch(`/api/appointments/${id}/${action}/`, { method: "POST" }).catch(() => {});
   };
 
   const filtered = appts.filter(a => filter === "all" || a.status === filter);

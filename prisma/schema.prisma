@@ -1,7 +1,6 @@
 // prisma/schema.prisma
-// CallAI — Supabase (PostgreSQL) schema
-
-generator client {
+// CallAI — Supabase (PostgreSQL) sche{
+  generator client {
   provider = "prisma-client-js"
 }
 

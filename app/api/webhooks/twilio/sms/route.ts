@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
-import { buildSmsTwiML, generateSmsReply } from "@/lib/twilio";
-import { prisma } from "@/lib/prisma";
+import { buildSmsTwiML, generateSmsReply } from "../../../../../lib/twilio";
+import { prisma } from "../../../../../lib/prisma";
 
 // POST /api/webhooks/twilio/sms
 export async function POST(req: NextRequest) {

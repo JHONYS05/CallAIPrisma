@@ -1,7 +1,7 @@
 import { NextRequest } from "next/server";
-import { withAuth, ok, fail, getPagination } from "@/lib/api";
-import { prisma } from "@/lib/prisma";
-import { sendSms } from "@/lib/twilio";
+import { withAuth, ok, fail, getPagination } from "../../../lib/api";
+import { prisma } from "../../../lib/prisma";
+import { sendSms } from "../../../lib/twilio";
 
 // GET /api/appointments
 export const GET = withAuth(async (req: NextRequest, userId: string) => {

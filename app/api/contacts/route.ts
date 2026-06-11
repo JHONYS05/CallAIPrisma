@@ -1,6 +1,6 @@
 import { NextRequest } from "next/server";
-import { withAuth, ok, fail, getPagination } from "@/lib/api";
-import { prisma } from "@/lib/prisma";
+import { withAuth, ok, fail, getPagination } from "../../../lib/api";
+import { prisma } from "../../../lib/prisma";
 
 // GET /api/contacts
 export const GET = withAuth(async (req: NextRequest, userId: string) => {

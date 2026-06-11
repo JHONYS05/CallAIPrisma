@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
-import { prisma } from "@/lib/prisma";
-import { ok, fail } from "@/lib/api";
+import { prisma } from "../../../../lib/prisma";
+import { ok, fail } from "../../../../lib/api";
 
 // GET /api/tenant/theme?domain=x OR ?subdomain=x OR ?slug=x
 // Public — no auth. Used by TenantThemeProvider on the frontend.

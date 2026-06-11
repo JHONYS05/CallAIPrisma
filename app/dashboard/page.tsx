@@ -1,12 +1,12 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import DashboardShell from "@/components/dashboard/DashboardShell";
-import StatsRow from "@/components/dashboard/StatsRow";
-import CallsTable from "@/components/dashboard/CallsTable";
-import AppointmentsPanel from "@/components/dashboard/AppointmentsPanel";
-import ActivityFeed from "@/components/dashboard/ActivityFeed";
-import { apiFetch } from "@/lib/useAuth";
+import DashboardShell from "../../components/dashboard/DashboardShell";
+import StatsRow from "../../components/dashboard/StatsRow";
+import CallsTable from "../../components/dashboard/CallsTable";
+import AppointmentsPanel from "../../components/dashboard/AppointmentsPanel";
+import ActivityFeed from "../../components/dashboard/ActivityFeed";
+import { apiFetch } from "../../lib/useAuth";
 
 export interface DashboardStats {
   totalCalls: number;

@@ -1,22 +1,23 @@
-import { auth } from "./lib/auth";
 import { NextResponse } from "next/server";
+import { getToken } from "next-auth/jwt";
 
 export async function proxy(req: Request) {
   const url = new URL(req.url);
   const pathname = url.pathname;
 
-  const session = await auth();
+  const token = await getToken({
+    req: req as any,
+    secret: process.env.NEXTAUTH_SECRET,
+  });
 
-  const isSignedIn = !!session?.user;
+  const isSignedIn = !!token;
 
-  // protect dashboard
   if (pathname.startsWith("/dashboard") && !isSignedIn) {
     const redirectUrl = new URL("/auth/login", req.url);
     redirectUrl.searchParams.set("callbackUrl", pathname);
     return NextResponse.redirect(redirectUrl);
   }
 
-  // redirect logged-in users away from login
   if (pathname === "/auth/login" && isSignedIn) {
     return NextResponse.redirect(new URL("/dashboard", req.url));
   }

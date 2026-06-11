@@ -1,6 +1,6 @@
 import { NextRequest } from "next/server";
-import { withAuth, ok, fail } from "@/lib/api";
-import { prisma } from "@/lib/prisma";
+import { withAuth, ok, fail } from "../../../../../lib/api";
+import { prisma } from "../../../../../lib/prisma";
 
 async function setStatus(userId: string, id: string, status: "CONFIRMED" | "CANCELLED") {
   const appt = await prisma.appointment.findFirst({

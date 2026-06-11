@@ -10,7 +10,7 @@ const nextConfig = {
   },
 };
 
-module.exports = nextConfig; */
+module.exports = nextConfig; 
 
 
 const nextConfig = {
@@ -19,4 +19,9 @@ const nextConfig = {
   },
 };
 
-module.exports = nextConfig;
+module.exports = nextConfig; */
+
+/* @type {import('next').NextConfig} */
+const nextConfig = {}
+
+module.exports = nextConfig

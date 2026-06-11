@@ -1,8 +1,8 @@
 "use client";
 import { useState, useEffect } from "react";
-import DashboardShell from "@/components/dashboard/DashboardShell";
-import { Badge, Card, CardHeader, StatCard } from "@/components/ui";
-import { apiFetch } from "@/lib/useAuth";
+import DashboardShell from "../../../components/dashboard/DashboardShell";
+import { Badge, Card, CardHeader, StatCard } from "../../../components/ui";
+import { apiFetch } from "../../../lib/useAuth";
 
 interface CallLog {
   id: string; callerNumber: string; contactName: string;

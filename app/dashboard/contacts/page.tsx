@@ -1,8 +1,8 @@
 "use client";
 import { useState, useEffect } from "react";
-import DashboardShell from "@/components/dashboard/DashboardShell";
-import { Badge, Card, CardHeader, StatCard, ActionButton } from "@/components/ui";
-import { useAuth, apiFetch } from "@/lib/useAuth";
+import DashboardShell from "../../../components/dashboard/DashboardShell";
+import { Badge, Card, CardHeader, StatCard, ActionButton } from "../../../components/ui";
+import { useAuth, apiFetch } from "../../../lib/useAuth";
 
 interface Contact {
   id: number;
@@ -35,12 +35,18 @@ export default function ContactsPage() {
   const [search, setSearch]       = useState("");
   const [sort, setSort]           = useState("name");
 
-  useEffect(() => {
+  /*seEffect(() => {
     
     apiFetch<{ results: Contact[] }>("/api/contacts/?limit=100")
       .then(d => setContacts(d.results))
       .catch(() => {});
-  }, [token]);
+  }, [token]); */
+  useEffect(() => {
+  fetch("/api/contacts")
+    .then(r => r.json())
+    .then(d => setContacts(d.results ?? []))
+    .catch(() => {});
+  }, []);
 
   const filtered = contacts
     .filter(c => !search || c.name.toLowerCase().includes(search.toLowerCase()) || c.phone_number.includes(search))

@@ -1,6 +1,6 @@
 import { NextRequest } from "next/server";
-import { withAuth, ok, fail } from "@/lib/api";
-import { prisma } from "@/lib/prisma";
+import { withAuth, ok, fail } from "../../../lib/api";
+import { prisma } from "../../../lib/prisma";
 
 // GET /api/tenant — owner gets their branding config
 export const GET = withAuth(async (_req: NextRequest, userId: string) => {

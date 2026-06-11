@@ -1,8 +1,8 @@
 import { NextRequest } from "next/server";
-import { withInternalKey, ok, fail } from "@/lib/api";
-import { prisma } from "@/lib/prisma";
-import { generateCallSummary } from "@/lib/openai";
-import { sendSms } from "@/lib/twilio";
+import { withInternalKey, ok, fail } from "../../../../lib/api";
+import { prisma } from "../../../../lib/prisma";
+import { generateCallSummary } from "../../../../lib/openai";
+import { sendSms } from "../../../../lib/twilio";
 
 // POST /api/internal/calls/log
 // Called by the WebSocket streaming server after a call ends
